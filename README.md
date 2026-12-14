@@ -8,7 +8,7 @@ MEMLE55 (13 Spring Boot 3 microservices),
 [CS2 Demo Analyzer](https://github.com/explosivebarrel/cs2-demo-analysis-tool),
 [Discord Music Bot](https://github.com/explosivebarrel/discord_complex_bot).
 
-Final-year CS student at Omsu State University. My thesis is SwarmOS -
+Final-year CS student at Omsk State University. My thesis is SwarmOS -
 RL flight policies for drone swarms trained in Isaac Lab.
 
 **Stack:** Kotlin, Java, Spring Boot, PostgreSQL, ClickHouse, Redis, Kafka, TypeScript, React, Python, Docker, Ansible.
